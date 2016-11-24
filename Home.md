@@ -9,10 +9,10 @@ This book originated partially due to the lack of example based resources for Vu
 This prompted me to write this guide, it will teach by a full example app and not by small abstract examples expecting the user to understand everything, some might be able to grasp that, but it is very difficult for newcomers to do so. In the long run, it'll decrease the cost of switching or getting started to VueJS significantly, at least that is the hope.
 
 ## Book status
-The book is a work in progress. 
+The book is a work in progress. We will be using the Projects feature which Github provides for project management.
 
 ## Contributing
-Concepts should be taught by example, theory should be pitched in while explaining the concept. Chapter size should be preferably small.
+Concepts should be taught by example, theory should be pitched in while explaining the concept. Chapter size should be preferably small. Please check the Projects tab for pending items and raise an issue if you want to help in the development of the book.
 
 All contributions are welcome, this project won't reject contributions unless there is a really good reason.
 
