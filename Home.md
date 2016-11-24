@@ -12,7 +12,15 @@ This prompted me to write this guide, it will teach by a full example app and no
 The book is a work in progress. We will be using the Projects feature which Github provides for project management.
 
 ## Contributing
-Concepts should be taught by example, theory should be pitched in while explaining the concept. Chapter size should be preferably small. Please check the Projects tab for pending items and raise an issue if you want to help in the development of the book.
+Concepts should be taught by example, theory should be pitched in while explaining the concept. Chapter size should be preferably small. 
+
+## What to Contribute?
+We are a contributor friendly project. First time contributors are especially encouraged to get in touch with the author if the want to start contributing into the world of FOSS. This is a beautiful world with an amazing community, this project is there to help you get started, along with other projects started by me.
+
+## Stuck?
+You can use http://reddit/r/vuejs or http://gitter.im/vuejs/vue to ask questions.
+
+As per what exactly the project needs, please check the Projects tab for pending items and raise an issue if you want to help in the development of the book.
 
 All contributions are welcome, this project won't reject contributions unless there is a really good reason.
 
