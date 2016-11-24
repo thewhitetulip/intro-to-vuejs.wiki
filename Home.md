@@ -18,7 +18,7 @@ Concepts should be taught by example, theory should be pitched in while explaini
 We are a contributor friendly project. First time contributors are especially encouraged to get in touch with the author if the want to start contributing into the world of FOSS. This is a beautiful world with an amazing community, this project is there to help you get started, along with other projects started by me.
 
 ## Stuck?
-You can use http://reddit/r/vuejs or http://gitter.im/vuejs/vue to ask questions.
+You can use http://reddit.com/r/vuejs or http://gitter.im/vuejs/vue to ask questions.
 
 As per what exactly the project needs, please check the Projects tab for pending items and raise an issue if you want to help in the development of the book.
 
