@@ -8,6 +8,8 @@ This book originated partially due to the lack of example based resources for Vu
 
 This prompted me to write this guide, it will teach by a full example app and not by small abstract examples expecting the user to understand everything, some might be able to grasp that, but it is very difficult for newcomers to do so. In the long run, it'll decrease the cost of switching or getting started to VueJS significantly, at least that is the hope.
 
+Apart from that, I strongly feel that despite the fact that we have a lot of open source tools, the learning resources aren't open source, not only are they closed source but also they cost a lot of money. It might not matter to those living in Silicon Valley, but for the rest of us, (who don't live in the US), the cost is very high. Thus, this will be a free and open source document, which will grow as it gains insights from the community. Overall, this should be enough for newcomers to get started.
+
 ## Book status
 The book is a work in progress. We will be using the Projects feature which Github provides for project management.
 
@@ -27,3 +29,7 @@ All contributions are welcome, this project won't reject contributions unless th
 ## Code
 
 The supporting code to this book is available on [intro-to-vuejs-code](https://github.com/thewhitetulip/intro-to-vuejs-code)
+
+## Roadmap
+
+There is no clear roadmap to the book, the final goal is to migrate the [Tasks](http://github.com/thewhitetulip/Tasks) to use the Vue frontend. Tasks is a full app which uses [Go](http://golang.org) as the backend, it has the UI, a command line client and supports RESTful API. Thus the end goal of the book is that we finish a working version of Tasks, it would help the newcomers to both Go and VueJS since they'd be working on an app which works.
